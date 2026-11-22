@@ -65,6 +65,16 @@ body{font-family:var(--sans);font-size:16px;line-height:1.5}
 .prose p+p{margin-top:12px}
 .prose b{color:var(--ink);font-weight:500}
 
+/* ---------- articles within About ---------- */
+.articles{margin-top:24px}
+.articles h3{font-family:var(--sans);font-size:16px;font-weight:600;line-height:24px}
+.articles ul{list-style:none;margin-top:8px}
+.articles li{font-family:var(--mono);font-size:14px;line-height:22px}
+.articles a{text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.articles a:hover{color:var(--muted)}
+.articles a:focus-visible{outline:2px solid currentColor;outline-offset:4px;border-radius:2px}
+.article-source{color:var(--muted)}
+
 /* ---------- drop the decorative gradients + 3D ---------- */
 .card::before,.tile::before,.clink::before,.skcol::before,.pager a::before,.btn::before,
 .card::after,.tile::after,.tl-item::before,.tl-item::after,.skill-tile::before{display:none}
