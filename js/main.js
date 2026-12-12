@@ -148,8 +148,9 @@ function countUp(el){
 }
 
 /* ===== boot sequence — short (~1.2s total) ===== */
+const ENABLE_BOOT_ANIMATION=document.documentElement.dataset.bootAnimation==='true';
 const boot=document.getElementById('boot');
-if(boot){
+if(boot&&ENABLE_BOOT_ANIMATION){
   const log=document.getElementById('bootLog'),bar=document.getElementById('bootBar'),pct=document.getElementById('bootPct');
   const steps=['> mounting /neural_core ... <span class="ok">[ok]</span>','> loading weights: transformers, langgraph, qlora ... <span class="ok">[ok]</span>','> warming inference engine ... <span class="ok">[ok]</span>','> calibrating gradient descent ... <span class="ok">[ok]</span>','> booting VEDANT.SHELKAR ... <span class="ok">[ready]</span>'];
   let si=0,p=0;
@@ -169,6 +170,7 @@ if(boot){
   }
   setTimeout(run,110);
 }else{
+  if(boot)boot.style.display='none';
   observeReveals();
 }
 

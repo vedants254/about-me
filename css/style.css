@@ -60,6 +60,7 @@ body::after{
 }
 
 /* ---------- boot loader (kept) ---------- */
+html[data-boot-animation="false"] #boot{display:none}
 #boot{position:fixed;inset:0;z-index:10000;background:var(--void);display:flex;align-items:center;justify-content:center;flex-direction:column;font-family:var(--mono);transition:opacity .6s ease,visibility .6s}
 #boot.done{opacity:0;visibility:hidden}
 .boot-inner{width:min(560px,86vw)}
